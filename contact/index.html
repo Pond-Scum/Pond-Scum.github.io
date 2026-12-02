@@ -20,11 +20,23 @@
       <img src="/assets/brand/wordmark-green.svg" alt="Pond Scum" class="w-80 sm:w-100 max-w-full h-auto">
     </a>
   </header>
-  <nav aria-label="Main navigation" class="sticky top-0 z-10 border-y border-sediment bg-void">
+  <nav aria-label="Main navigation" class="sticky top-0 z-10 border-y border-sediment bg-void font-display">
     <div class="flex justify-center">
       <a class="nav-link" href="/">Home</a>
       <a class="nav-link" href="/devlog/">Devlog</a>
-      <a class="nav-link is-active" href="/contact/" aria-current="page">Contact</a>
+      <details class="nav-dropdown" name="main-nav">
+        <summary class="nav-link">Games</summary>
+        <div class="nav-panel">
+          <p class="nav-empty">No games listed yet.</p>
+        </div>
+      </details>
+      <details class="nav-dropdown" name="main-nav">
+        <summary class="nav-link is-active">Info</summary>
+        <div class="nav-panel">
+          <a class="nav-link" href="/about/">About Us</a>
+          <a class="nav-link is-active" href="/contact/" aria-current="page">Contact</a>
+        </div>
+      </details>
     </div>
   </nav>
   <main id="main" tabindex="-1" class="w-full max-w-4xl mx-auto px-6 py-14 sm:py-20 flex-1">
@@ -32,9 +44,14 @@
     <p class="text-lg"><a class="text-radioactive underline underline-offset-4 break-all" href="mailto:contact@pondscum.games">contact@pondscum.games</a></p>
   </main>
   <footer class="border-t border-sediment">
-    <div class="max-w-4xl mx-auto px-6 py-6 flex flex-wrap justify-between gap-4 text-sm text-residue">
+    <div class="max-w-4xl mx-auto px-6 py-4 flex flex-wrap items-center justify-between gap-4 text-sm text-residue">
       <span>&copy; 2026 Pond Scum</span>
-      <a class="hover:text-radioactive" href="/contact/">Contact</a>
+      <div class="flex items-center gap-4">
+        <a class="hover:text-radioactive" href="/contact/">Contact</a>
+        <a class="footer-icon" href="https://pond-scum-games.itch.io/" aria-label="Pond Scum on itch.io">
+          <img src="/assets/brand/itch-io.svg" alt="" width="23" height="21">
+        </a>
+      </div>
     </div>
   </footer>
 </body>
