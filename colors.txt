@@ -1,0 +1,9 @@
+black - #080808 (background)
+lime green - #39FF14 (links/buttons/highlights)
+white - #F4FFed (main body text)
+dark gray - #53584A (thin rules / borders / ui seperators)
+light gray - #A0A69C (low importance metadata / footer copy)
+
+Wordmark: Shlop (never share this font file)
+Headers: Instrument Serif
+Body: Space Grotesk

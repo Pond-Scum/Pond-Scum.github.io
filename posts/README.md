@@ -1,0 +1,1 @@
+Create a file named YYYY-MM-DD-post-title.md. Start with `# Your title`, then a blank line and your Markdown article. Only publish your own trusted Markdown (raw HTML is supported). This README is ignored by the build.

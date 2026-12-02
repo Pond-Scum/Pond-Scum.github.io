@@ -1,0 +1,27 @@
+@import "tailwindcss" source(none);
+@source "../dist";
+@theme {
+  --color-void: #080808;
+  --color-radioactive: #39ff14;
+  --color-bone: #f4ffed;
+  --color-sediment: #53584a;
+  --color-residue: #a0a69c;
+  --font-sans: "Space Grotesk", sans-serif;
+  --font-display: "Instrument Serif", Georgia, serif;
+}
+:root { color-scheme: dark; }
+body { margin: 0; }
+:focus-visible { outline: 2px solid #39ff14; outline-offset: 4px; }
+.nav-link { display: block; padding: .75rem 1.25rem; text-decoration: none; }
+.nav-link:hover, .nav-link[aria-current="page"] { color: var(--color-radioactive); }
+article.post { line-height: 1.75; overflow-wrap: anywhere; }
+.post > * + * { margin-top: 1rem; }
+.post h2, .post h3 { font-family: var(--font-display); line-height: 1.1; margin-top: 2rem; }
+.post h2 { font-size: 2.25rem; }
+.post h3 { font-size: 1.6rem; }
+.post a { color: var(--color-radioactive); text-decoration: underline; }
+.post ul, .post ol { padding-left: 1.5rem; list-style: revert; }
+.post pre { padding: 1rem; border: 1px solid var(--color-sediment); overflow-x: auto; }
+.post blockquote { border-left: 2px solid var(--color-radioactive); padding-left: 1rem; color: var(--color-residue); }
+.post img { max-width: 100%; height: auto; }
+.post code { font-family: monospace; }
