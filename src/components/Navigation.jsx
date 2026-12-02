@@ -13,7 +13,12 @@ export default function Navigation({ url, section }) {
     const selected = links.some(([, href]) => href === section);
     return <div className="nav-dropdown">
       <button type="button" className={'nav-link' + (selected ? ' is-active' : '')}
-        aria-expanded="false" aria-controls={'menu-' + label}>{label}</button>
+        aria-expanded="false" aria-controls={'menu-' + label}>
+        {label}
+        <svg aria-hidden="true" width="12" height="8" viewBox="0 0 12 8" fill="none">
+          <path d="m1 1.5 5 5 5-5" stroke="currentColor" strokeWidth="1.5" />
+        </svg>
+      </button>
       <div className="nav-panel" id={'menu-' + label} hidden>
         {links.length ? links.map(([name, href]) => link(name, href)) : <p className="nav-empty">No games listed yet.</p>}
       </div>

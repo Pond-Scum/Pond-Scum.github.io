@@ -56,15 +56,8 @@ body { margin: 0; }
   list-style: none;
 }
 
-.nav-dropdown button::after {
-  content: "";
-  width: .3em;
-  height: .3em;
-  border-right: 1px solid currentColor;
-  border-bottom: 1px solid currentColor;
-  rotate: 45deg;
-}
-.nav-dropdown button[aria-expanded="true"]::after { rotate: 225deg; }
+.nav-dropdown button svg { flex-shrink: 0; }
+.nav-dropdown button[aria-expanded="true"] svg { transform: rotate(180deg); }
 .nav-panel {
   position: absolute;
   top: calc(100% + .35rem);
