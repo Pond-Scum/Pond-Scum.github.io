@@ -76,14 +76,6 @@ body { margin: 0; }
   font: .875rem/1.5 var(--font-sans);
   color: var(--color-residue);
 }
-.home-intro { container-type: inline-size; }
-.home-slogan {
-  font-size: min(6.25rem, 8.25cqi);
-  white-space: nowrap;
-}
-@media (max-width: 39.99rem) {
-  .home-slogan { font-size: clamp(3rem, 10vw, 4.25rem); white-space: normal; text-wrap: balance; }
-}
 .footer-inner { min-height: 6.5rem; padding-block: 1.25rem; }
 .footer-icon img { display: block; width: 1.65rem; height: auto; }
 .footer-icon {

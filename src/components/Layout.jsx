@@ -26,7 +26,7 @@ export default function Layout({ site, url, title, section = url, description = 
       <a href="#main" className="skip-link">Skip to content</a>
       <Header />
       <Navigation url={url} section={section} />
-      <main id="main" tabIndex={-1} className={'w-full mx-auto px-6 py-14 sm:py-20 flex-1 ' + (url === '/' ? 'max-w-7xl' : 'max-w-4xl')}>{children}</main>
+      <main id="main" tabIndex={-1} className="w-full max-w-4xl mx-auto px-6 py-14 sm:py-20 flex-1">{children}</main>
       <Footer />
     </body>
   </html>;

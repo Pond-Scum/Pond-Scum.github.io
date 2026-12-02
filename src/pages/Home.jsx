@@ -1,9 +1,12 @@
 import React from 'react';
-import { studioDescription } from '../studio.js';
+import Heading from '../components/Heading.jsx';
 
 export default function Home() {
-  return <div className="home-intro">
-    <h1 className="home-slogan font-display leading-none mb-6">We make games your mother hates.</h1>
-    <p className="text-lg leading-relaxed">{studioDescription}</p>
-  </div>;
+  return <>
+    <Heading>We make games your mother hates.</Heading>
+    <div className="space-y-6 text-lg leading-relaxed">
+      <p>We're an up-and-coming indie game studio ready to rock your world with games you couldn't even fathom. Our team is made up of classically trained developers with a finely honed eye for what makes games rip.</p>
+      <p>Announcements about our first project are coming soon. Stay tuned!</p>
+    </div>
+  </>;
 }

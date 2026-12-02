@@ -18,7 +18,7 @@ React builds the site into ordinary HTML. Each JSX file describes a piece of the
 | To change | Edit |
 | --- | --- |
 | Home, About Us, Contact, or Devlog | The matching file in `src/pages/` |
-| The studio description shared by Home and About Us | `src/studio.js` |
+| The About Us description and default page metadata | `src/studio.js` |
 | The wordmark, menus, or footer | `Header.jsx`, `Navigation.jsx`, or `Footer.jsx` in `src/components/` |
 | Fonts, colors, spacing, and mobile styles | `src/style.css` |
 | How dropdowns open and close | `assets/navigation.js` |
