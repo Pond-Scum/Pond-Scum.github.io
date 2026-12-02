@@ -1,1 +1,15 @@
-{"name":"pond-scum-site","private":true,"type":"module","scripts":{"build":"node build.mjs","dev":"node dev.mjs"},"devDependencies":{"tailwindcss":"^4.1.0","@tailwindcss/cli":"^4.1.0","marked":"^15.0.12"}}
+{
+  "name": "pond-scum-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "build:pages": "node build.mjs --pages",
+    "dev": "node dev.mjs"
+  },
+  "devDependencies": {
+    "tailwindcss": "^4.1.0",
+    "@tailwindcss/cli": "^4.1.0",
+    "marked": "^15.0.12"
+  }
+}
